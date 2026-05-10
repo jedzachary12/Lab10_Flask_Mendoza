@@ -1,0 +1,13 @@
+body {
+    background-color: #F8F8F8; /* Light Gray */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav {
+    background-color: #44443B; /* Dark Gray */
+    padding: 10px;
+}
+nav a {
+    color: #EC7A1C; /* Vibrant Orange */
+    text-decoration: none;
+    margin-right: 10px;
+}
